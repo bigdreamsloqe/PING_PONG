@@ -2,7 +2,7 @@
 A 2player Ping pong game using c++ and Raylib.
 
 A simple game using Raylib and c++ pure code no AI.
-<img width="1813" height="950" alt="image" src="https://github.com/user-attachments/assets/804064ae-1295-40af-8a70-1e022b6c5455" />
+<img width="1813" height="947" alt="image" src="https://github.com/user-attachments/assets/7637bdd4-ffd6-4216-b0da-9372a9c530f1" />
 
 Just a simple game with only some Easy instructions
 Here they are: 
