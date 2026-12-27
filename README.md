@@ -6,6 +6,15 @@ A simple game using Raylib and c++ pure code no AI.
 
 Just a simple game with only some Easy instructions
 Here they are: 
+Enter the name of the player 1 first and then enter the name of the player 2.
+You dont need the mouse Cuz there is no cursor So, Just type your name.
+
 For player 1 use the keys "w" and "S".
+
 For player 2 use the up and down arrow key.
+
 The first to get 10 wins.
+
+And if you want to play again Simply press "R" Key.
+
+HAVE FUN :)
